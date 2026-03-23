@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HK Adventure | Travel, Bookings & Visa Support</title>
+    <meta
+      name="description"
+      content="HK Adventure offers travel arrangements, flight and hotel bookings, and visa application support."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/whatsapp.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;700;800&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <a href="#" class="hero-logo">
+          <img src="./images/HK Adventure safari logo.png" alt="HK Adventure logo" />
+        </a>
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="tag">Trusted Travel Partner</p>
+            <h1 class="hero-title">ADVENTURE TOURISM</h1>
+            <p class="lead">
+              We handle your travel arrangements, airline and hotel bookings,
+              and visa applications so your journey is smooth from day one.
+            </p>
+            <form class="hero-search" action="#packages" method="get">
+              <input
+                type="text"
+                name="q"
+                placeholder="Travels, sight seeings"
+                aria-label="Search trips"
+              />
+              <button type="submit">SEARCH</button>
+            </form>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#plan-trip">Online Booking Form</a>
+              <a class="btn btn-outline" href="#services">See Services</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="plan-trip" class="section">
+        <div class="container">
+          <div id="bookingFormCard" class="booking-card is-hidden">
+            <h2>Online Booking Form</h2>
+            <p>Submit your trip details and we will reply by email.</p>
+            <form
+              class="booking-form"
+              action="https://formsubmit.co/hkadventure.hr@gmail.com"
+              method="POST"
+            >
+              <input type="hidden" name="_subject" value="New Online Booking Request" />
+              <input type="hidden" name="_captcha" value="false" />
+              <input type="hidden" id="bookingNextUrl" name="_next" value="" />
+
+              <label for="bookingName">Full Name</label>
+              <input id="bookingName" name="Full Name" type="text" required />
+
+              <label for="bookingEmail">Email</label>
+              <input id="bookingEmail" name="Email" type="email" required />
+
+              <label for="bookingPhone">Phone Number</label>
+              <input id="bookingPhone" name="Phone Number" type="tel" required />
+
+              <label for="bookingDestination">Destination</label>
+              <input
+                id="bookingDestination"
+                name="Destination"
+                type="text"
+                placeholder="e.g., Nairobi"
+                required
+              />
+
+              <label for="bookingTravelDate">Travel Date</label>
+              <input id="bookingTravelDate" name="Travel Date" type="date" required />
+
+              <label for="bookingStayDays">Days to Stay</label>
+              <input
+                id="bookingStayDays"
+                name="Days to Stay"
+                type="number"
+                min="1"
+                required
+              />
+
+              <label for="bookingTravelers">Number of Travelers</label>
+              <input
+                id="bookingTravelers"
+                name="Travelers"
+                type="number"
+                min="1"
+                required
+              />
+
+              <label for="bookingNotes">Special Notes</label>
+              <textarea
+                id="bookingNotes"
+                name="Special Notes"
+                rows="4"
+                placeholder="Any preferences, budget, hotel, or visa support needed"
+              ></textarea>
+
+              <button class="btn btn-primary full" type="submit">Send Booking</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <h2>Our Services</h2>
+          <div class="cards">
+            <details class="card service-item">
+              <summary>Adventure Safaries</summary>
+              <ul>
+                <li>Wildlife game drives with trained local guides.</li>
+                <li>Custom safari routes for solo, couples, or groups.</li>
+                <li>Lodge and camp booking with transport planning.</li>
+              </ul>
+            </details>
+            <details class="card service-item">
+              <summary>Airline & Hotel Bookings</summary>
+              <ul>
+                <li>Flight options that match your budget and schedule.</li>
+                <li>Hotel choices from standard to luxury stays.</li>
+                <li>Airport transfers and check-in support.</li>
+              </ul>
+            </details>
+            <details class="card service-item">
+              <summary>Visa Applications</summary>
+              <ul>
+                <li>Document checklist and eligibility guidance.</li>
+                <li>Form filling and embassy appointment support.</li>
+                <li>Follow-up support until submission is complete.</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="packages" class="section alt">
+        <div class="container">
+          <h2>Featured Packages</h2>
+          <p class="section-note">Best Deals Folder (click each package)</p>
+          <div class="cards">
+            <details class="card package-folder">
+              <summary>City Tours</summary>
+              <h4 class="package-subtitle">Destinations:</h4>
+              <h5 class="package-subtitle">Nairobi</h5>
+              <img
+                class="package-image"
+                src="./images/three.jpeg"
+                alt="Nairobi destination"
+              />
+              <h5 class="package-subtitle">Mombasa</h5>
+              <img
+                class="package-image"
+                src="./images/mombasa.jpeg"
+                alt="Mombasa destination"
+              />
+              <article class="mombasa-spotlight">
+                <p class="offer-chip">Premier Beach Deal</p>
+                <h6 class="mombasa-title">Mombasa City Tour</h6>
+                <p class="mombasa-copy">
+                  A tropical coastline escape designed for travelers seeking
+                  beach tourism with comfort and culture in one trip.
+                </p>
+                <div class="mombasa-highlights">
+                  <p><strong>Total Cost:</strong> $550</p>
+                  <p><strong>Duration:</strong> 5 Days / 4 Nights</p>
+                </div>
+                <p class="mombasa-includes-title">Package Includes:</p>
+                <ul class="mombasa-includes">
+                  <li>Round-trip flights from Nairobi (JKIA).</li>
+                  <li>Comfortable 4-star beach resort stay.</li>
+                  <li>Seamless return airport transfers.</li>
+                  <li>Daily breakfast throughout the retreat.</li>
+                  <li>
+                    Guided cultural tourism experience through Fort Jesus and
+                    the vibrant Old Town.
+                  </li>
+                </ul>
+                <p class="mombasa-close">
+                  The ultimate blend of coastal relaxation and historical
+                  exploration.
+                </p>
+              </article>
+              <h5 class="package-subtitle">Dubai</h5>
+              <img
+                class="package-image"
+                src="./images/dubai.png"
+                alt="Dubai destination"
+              />
+              <article class="dubai-spotlight">
+                <p class="offer-chip offer-chip-dubai">Dubai Best Deal</p>
+                <h6 class="dubai-title">Modern Adventure in Dubai</h6>
+                <p class="dubai-copy">
+                  Experience the absolute best in modern adventure with an
+                  unparalleled package designed for shopping, extensive city
+                  tours, and iconic desert safaris.
+                </p>
+                <div class="dubai-highlights">
+                  <p><strong>Estimated Cost:</strong> $1,100</p>
+                  <p><strong>Duration:</strong> 6 Days / 5 Nights</p>
+                </div>
+                <p class="dubai-includes-title">Package Includes:</p>
+                <ul class="dubai-includes">
+                  <li>Round-trip flights from Nairobi.</li>
+                  <li>Central 4-star hotel accommodation.</li>
+                  <li>Convenient airport transfers.</li>
+                  <li>Essential visa assistance.</li>
+                  <li>Guided city tour and a theme park pass.</li>
+                  <li>Thrilling desert safari with dinner.</li>
+                </ul>
+                <p class="dubai-close">
+                  A truly memorable modern escape from start to finish.
+                </p>
+              </article>
+              <h5 class="package-subtitle">Bangkok</h5>
+              <img
+                class="package-image"
+                src="./images/bangkok.jpeg"
+                alt="Bangkok destination"
+              />
+              <article class="bangkok-spotlight">
+                <p class="offer-chip offer-chip-bangkok">Bangkok Best Deal</p>
+                <h6 class="bangkok-title">Cultural Tourism in Bangkok</h6>
+                <p class="bangkok-copy">
+                  Immerse yourself in rich heritage and street-side culinary
+                  magic with a compelling package designed for cultural tourism.
+                </p>
+                <div class="bangkok-highlights">
+                  <p><strong>Estimated Cost:</strong> $1,400</p>
+                  <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+                </div>
+                <p class="bangkok-includes-title">Package Includes:</p>
+                <ul class="bangkok-includes">
+                  <li>Round-trip flights from Nairobi.</li>
+                  <li>Airport transfers on arrival and departure.</li>
+                  <li>Comfortable 4-star hotel stay with breakfast.</li>
+                  <li>
+                    Full-day guided tour of iconic temples and the Grand Palace.
+                  </li>
+                  <li>Expert visa assistance from our team.</li>
+                  <li>
+                    Optional customization support: cooking classes, theatre
+                    tickets, and exciting day trips.
+                  </li>
+                </ul>
+                <p class="bangkok-close">
+                  Discover the vibrant heart of Thailand with a tailored travel
+                  experience.
+                </p>
+              </article>
+              <h5 class="package-subtitle">Paris</h5>
+              <img
+                class="package-image"
+                src="./images/paris.jpeg"
+                alt="Paris destination"
+              />
+              <article class="paris-spotlight">
+                <p class="offer-chip offer-chip-paris">Paris Best Deal</p>
+                <h6 class="paris-title">Romantic Escape in Paris</h6>
+                <p class="paris-copy">
+                  Create unforgettable moments in the most romantic city in the
+                  world with an exclusive package crafted for sophisticated
+                  cultural tourism.
+                </p>
+                <div class="paris-highlights">
+                  <p><strong>Estimated Cost:</strong> $2,400</p>
+                  <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+                </div>
+                <p class="paris-includes-title">Package Includes:</p>
+                <ul class="paris-includes">
+                  <li>Round-trip flights from Nairobi.</li>
+                  <li>Airport transfers on arrival and departure.</li>
+                  <li>Well-located 4-star hotel stay with breakfast.</li>
+                  <li>
+                    Guided tour of the Eiffel Tower, Louvre Museum, and a
+                    scenic Seine River cruise.
+                  </li>
+                  <li>Personalized visa assistance from our experienced team.</li>
+                </ul>
+                <p class="paris-close">
+                  A refined travel arrangement that turns your Paris dream into
+                  reality.
+                </p>
+              </article>
+              <h5 class="package-subtitle">Kuala Lumpur</h5>
+              <img
+                class="package-image"
+                src="./images/kuara.jpeg"
+                alt="Kuala Lumpur destination"
+              />
+              <article class="kualalumpur-spotlight">
+                <p class="offer-chip offer-chip-kualalumpur">
+                  Kuala Lumpur Best Deal
+                </p>
+                <h6 class="kualalumpur-title">
+                  Modernity and Tradition in Kuala Lumpur
+                </h6>
+                <p class="kualalumpur-copy">
+                  Discover a mesmerizing blend of modernity and tradition in
+                  the heart of Southeast Asia with a compelling package crafted
+                  for cultural tourism.
+                </p>
+                <div class="kualalumpur-highlights">
+                  <p><strong>Estimated Cost:</strong> $1,550</p>
+                  <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+                </div>
+                <p class="kualalumpur-includes-title">Package Includes:</p>
+                <ul class="kualalumpur-includes">
+                  <li>Round-trip flights from Nairobi.</li>
+                  <li>Airport transfers on arrival and departure.</li>
+                  <li>Central 4-star hotel stay with daily breakfast.</li>
+                  <li>
+                    Full-day guided tour of the Petronas Twin Towers, Batu
+                    Caves, and bustling food markets.
+                  </li>
+                  <li>
+                    Best for travelers seeking an authentic cultural tourism
+                    experience.
+                  </li>
+                  <li>Professional visa assistance for the entire journey.</li>
+                </ul>
+                <p class="kualalumpur-close">
+                  A complete and immersive Kuala Lumpur adventure.
+                </p>
+              </article>
+              <h5 class="package-subtitle">London</h5>
+              <img
+                class="package-image"
+                src="./images/london.jpeg"
+                alt="London destination"
+              />
+              <article class="london-spotlight">
+                <p class="offer-chip offer-chip-london">London Best Deal</p>
+                <h6 class="london-title">Iconic London Cultural Escape</h6>
+                <p class="london-copy">
+                  Experience the iconic landmarks and rich history of the
+                  British capital with a premier package made for cultural
+                  tourism and city exploration.
+                </p>
+                <div class="london-highlights">
+                  <p><strong>Estimated Cost:</strong> $2,600</p>
+                  <p><strong>Duration:</strong> 7 Days / 6 Nights</p>
+                </div>
+                <p class="london-includes-title">Package Includes:</p>
+                <ul class="london-includes">
+                  <li>Round-trip flights from Nairobi.</li>
+                  <li>Airport transfers on arrival and departure.</li>
+                  <li>Comfortable 4-star hotel stay with daily breakfast.</li>
+                  <li>Guided tour of royal palaces and world-class museums.</li>
+                  <li>
+                    Best for cultural, historical, and cosmopolitan adventure.
+                  </li>
+                  <li>
+                    Expert visa assistance for a smooth application process.
+                  </li>
+                </ul>
+                <p class="london-close">
+                  A complete London cultural tourism and urban adventure
+                  journey.
+                </p>
+              </article>
+              <h5 class="package-subtitle">Johannesburg</h5>
+              <img
+                class="package-image"
+                src="./images/johannes.jpeg"
+                alt="Johannesburg destination"
+              />
+              <article class="johannesburg-spotlight">
+                <p class="offer-chip offer-chip-johannesburg">
+                  Johannesburg Best Deal
+                </p>
+                <h6 class="johannesburg-title">
+                  Urban Exploration in Johannesburg
+                </h6>
+                <p class="johannesburg-copy">
+                  Uncover the dynamic heart of South Africa with a special
+                  package tailored for urban exploration and historical context.
+                </p>
+                <div class="johannesburg-highlights">
+                  <p><strong>Estimated Cost:</strong> $1,150</p>
+                  <p><strong>Duration:</strong> 5 Days / 4 Nights</p>
+                </div>
+                <p class="johannesburg-includes-title">Package Includes:</p>
+                <ul class="johannesburg-includes">
+                  <li>Round-trip flights from Nairobi.</li>
+                  <li>Reliable airport transfers.</li>
+                  <li>Comfortable 4-star hotel stay with daily breakfast.</li>
+                  <li>Visa assistance with step-by-step support.</li>
+                  <li>
+                    Best for history buffs and travelers interested in Gold
+                    Reef City or a nearby safari destination.
+                  </li>
+                </ul>
+                <p class="johannesburg-close">
+                  A stress-free and insightful urban adventure.
+                </p>
+              </article>
+              <h5 class="package-subtitle">Cape Town</h5>
+              <h5 class="package-subtitle">Cairo</h5>
+              <img
+                class="package-image"
+                src="./images/cairo.jpeg"
+                alt="Cairo destination"
+              />
+              <article class="cairo-spotlight">
+                <p class="offer-chip offer-chip-cairo">Cairo Best Deal</p>
+                <h6 class="cairo-title">Ancient Wonder in Cairo</h6>
+                <p class="cairo-copy">
+                  Journey to the cradle of civilization with an exquisite
+                  package designed for lovers of ancient wonder and cultural
+                  tourism.
+                </p>
+                <div class="cairo-highlights">
+                  <p><strong>Estimated Cost:</strong> $1,350</p>
+                  <p><strong>Duration:</strong> 6 Days / 5 Nights</p>
+                </div>
+                <p class="cairo-includes-title">Package Includes:</p>
+                <ul class="cairo-includes">
+                  <li>Round-trip flights from Nairobi.</li>
+                  <li>Airport transfers on arrival and departure.</li>
+                  <li>Comfortable 4-star hotel stay with breakfast.</li>
+                  <li>
+                    Full-day guided tour of the Great Pyramids and Egyptian
+                    Museum.
+                  </li>
+                  <li>Full visa assistance for this ancient adventure.</li>
+                </ul>
+                <p class="cairo-close">
+                  Explore the Nile, bustling bazaars, and the fascinating
+                  history of this historic land.
+                </p>
+              </article>
+              <p>Duration: 3 days / 2 nights</p>
+              <p>
+                Includes flights, hotel stay, airport transfer, and city tour.
+              </p>
+            </details>
+            <details class="card package-folder">
+              <summary>Adventure Safari Deal</summary>
+              <h4 class="package-subtitle">Destination: Nairobi National Park</h4>
+              <article class="nairobi-spotlight">
+                <p class="offer-chip offer-chip-nairobi">Nairobi National Park Best Deal</p>
+                <h6 class="nairobi-title">Safari Adventure at the City Edge</h6>
+                <p class="nairobi-copy">
+                  Enjoy a quick Nairobi National Park safari at the city edge,
+                  perfect for adventure and convenient travel from Nairobi.
+                </p>
+                <div class="nairobi-highlights">
+                  <p><strong>Estimated Total Cost:</strong> $180 per person</p>
+                  <p><strong>Duration:</strong> 6 Hours</p>
+                </div>
+                <p class="nairobi-includes-title">
+                  What's Included in Your Nairobi National Park Day Deal:
+                </p>
+                <ul class="nairobi-includes">
+                  <li>Private 4x4 safari vehicle with hotel/residence pickup and drop-off.</li>
+                  <li>Professional licensed safari driver guide.</li>
+                  <li>Nairobi National Park entry fees and conservation levies.</li>
+                  <li>Half-day game drive for top wildlife viewing.</li>
+                  <li>Lunch or brunch at a designated scenic picnic point.</li>
+                  <li>Bottled drinking water during the trip.</li>
+                </ul>
+              </article>
+              <h4 class="package-subtitle">Destination: Lake Naivasha</h4>
+              <article class="naivasha-spotlight">
+                <p class="offer-chip offer-chip-naivasha">Lake Naivasha Best Deal</p>
+                <h6 class="naivasha-title">Refreshing Lakeside Wildlife Escape</h6>
+                <p class="naivasha-copy">
+                  Enjoy a refreshing lakeside and wildlife experience with this
+                  3-day / 2-night Lake Naivasha package from Nairobi.
+                </p>
+                <div class="naivasha-highlights">
+                  <p><strong>Estimated Cost:</strong> $450</p>
+                  <p><strong>Duration:</strong> 3 Days / 2 Nights</p>
+                </div>
+                <p class="naivasha-includes-title">What's Included:</p>
+                <ul class="naivasha-includes">
+                  <li>Round-trip private 4x4 transport from Nairobi with pop-up roof.</li>
+                  <li>Expert professional safari driver guide.</li>
+                  <li>4-star lodge or luxury tented camp stay on full-board basis.</li>
+                  <li>All meals throughout the stay.</li>
+                  <li>Mandatory KWS park entry fees and conservation levies.</li>
+                  <li>Multiple game drives during the package.</li>
+                  <li>Dedicated boat trip to Crescent Island with walking safari.</li>
+                  <li>Bottled drinking water provided in the vehicle.</li>
+                </ul>
+              </article>
+              <h4 class="package-subtitle">Destination: Lake Nakuru National Park</h4>
+              <article class="nakuru-spotlight">
+                <p class="offer-chip offer-chip-nakuru">
+                  Lake Nakuru National Park Best Deal
+                </p>
+                <h6 class="nakuru-title">Flamingo and Rhino Safari Escape</h6>
+                <p class="nakuru-copy">
+                  Witness the spectacle of flamingos and a thriving rhino
+                  population with this package tailored for bird and rhino safaris.
+                </p>
+                <div class="nakuru-highlights">
+                  <p><strong>Estimated Cost:</strong> $550</p>
+                  <p><strong>Duration:</strong> 3 Days / 2 Nights</p>
+                </div>
+                <p class="nakuru-includes-title">What's Included:</p>
+                <ul class="nakuru-includes">
+                  <li>Private round-trip 4x4 transport from Nairobi.</li>
+                  <li>Professional safari driver guide.</li>
+                  <li>Full-board stay at a quality mid-range lodge.</li>
+                  <li>KWS park entry fees and conservation levies.</li>
+                  <li>Multiple game drives for optimal wildlife sightings.</li>
+                  <li>
+                    Best viewing opportunities for white and black rhinos,
+                    pelicans, flamingos, and the pink-rimmed lake.
+                  </li>
+                  <li>Bottled drinking water throughout the trip.</li>
+                </ul>
+              </article>
+              <h4 class="package-subtitle">Destination: Masai Mara National Reserve</h4>
+              <article class="masaimara-spotlight">
+                <p class="offer-chip offer-chip-masaimara">
+                  Masai Mara National Reserve Best Deal
+                </p>
+                <h6 class="masaimara-title">
+                  Big Five Safari and Wildebeest Migration Experience
+                </h6>
+                <p class="masaimara-copy">
+                  Experience the world-renowned Big Five safari and the Annual
+                  Wildebeest Migration with this package crafted for safari,
+                  adventure, and cultural tourism.
+                </p>
+                <div class="masaimara-highlights">
+                  <p><strong>Price From:</strong> $950</p>
+                  <p><strong>Duration:</strong> 4 Days / 3 Nights</p>
+                </div>
+                <p class="masaimara-includes-title">What's Included:</p>
+                <ul class="masaimara-includes">
+                  <li>Professional round-trip 4x4 transport from Nairobi.</li>
+                  <li>Skilled and experienced safari driver guide.</li>
+                  <li>Full-board stay at a premium mid-range tented camp or lodge.</li>
+                  <li>All mandatory park and reserve entry fees.</li>
+                  <li>Multiple extensive game drives for maximum wildlife sightings.</li>
+                  <li>
+                    Best opportunities to track lions, elephants, leopards,
+                    buffaloes, and rhinos.
+                  </li>
+                  <li>Bottled drinking water for comfort during game drives.</li>
+                </ul>
+              </article>
+              <h4 class="package-subtitle">Destination: Amboseli National Park</h4>
+              <article class="amboseli-spotlight">
+                <p class="offer-chip offer-chip-amboseli">
+                  Amboseli National Park Best Deal
+                </p>
+                <h6 class="amboseli-title">
+                  Elephant Safari with Mt. Kilimanjaro Views
+                </h6>
+                <p class="amboseli-copy">
+                  Behold large elephant herds against the iconic backdrop of
+                  Mt. Kilimanjaro with this premier Amboseli safari package.
+                </p>
+                <div class="amboseli-highlights">
+                  <p><strong>Estimated Cost:</strong> $600</p>
+                  <p><strong>Duration:</strong> 3 Days / 2 Nights</p>
+                </div>
+                <p class="amboseli-includes-title">What's Included:</p>
+                <ul class="amboseli-includes">
+                  <li>Private round-trip 4x4 transport from Nairobi.</li>
+                  <li>Professional safari driver guide.</li>
+                  <li>Full-board accommodation at a comfortable mid-range lodge.</li>
+                  <li>KWS park entry fees and conservation levies.</li>
+                  <li>Extensive game drives for elephants, hippos, and birdlife.</li>
+                  <li>Breathtaking views of Mt. Kilimanjaro during the safari.</li>
+                  <li>Bottled drinking water provided in the vehicle.</li>
+                </ul>
+              </article>
+              <h4 class="package-subtitle">
+                Destination: Tsavo East and West National Parks
+              </h4>
+              <article class="tsavo-spotlight">
+                <p class="offer-chip offer-chip-tsavo">
+                  Combined Tsavo East and West Best Deal
+                </p>
+                <h6 class="tsavo-title">
+                  Red Elephants, Diverse Terrain, and Mzima Springs Safari
+                </h6>
+                <p class="tsavo-copy">
+                  Explore the diverse landscapes, red elephants, and mystical
+                  springs of Tsavo East and West with this comprehensive safari package.
+                </p>
+                <div class="tsavo-highlights">
+                  <p><strong>Estimated Cost:</strong> $880</p>
+                  <p><strong>Duration:</strong> 5 Days / 4 Nights</p>
+                </div>
+                <p class="tsavo-includes-title">What's Included:</p>
+                <ul class="tsavo-includes">
+                  <li>Professional round-trip 4x4 transport from Nairobi.</li>
+                  <li>Skilled and experienced safari driver guide.</li>
+                  <li>
+                    Full-board accommodation across comfortable mid-range lodges
+                    in both Tsavo East and Tsavo West.
+                  </li>
+                  <li>All park entry fees for both Tsavo East and Tsavo West.</li>
+                  <li>Extensive daily game drives across contrasting terrains.</li>
+                  <li>
+                    Wildlife and attraction visits including red elephants,
+                    large game populations, and Mzima Springs.
+                  </li>
+                  <li>Bottled drinking water provided throughout the trip.</li>
+                </ul>
+              </article>
+              <h4 class="package-subtitle">Destination: Mt. Kenya National Park</h4>
+              <article class="mtkenya-spotlight">
+                <p class="offer-chip offer-chip-mtkenya">
+                  Mt. Kenya National Park Best Deal
+                </p>
+                <h6 class="mtkenya-title">
+                  High-Altitude Hiking and Mountain Adventure
+                </h6>
+                <p class="mtkenya-copy">
+                  Ascend into high-altitude landscapes and snowy peaks with this
+                  package crafted for hiking and adventure tourism.
+                </p>
+                <div class="mtkenya-highlights">
+                  <p><strong>Price From:</strong> $500</p>
+                  <p><strong>Duration:</strong> 3 Days / 2 Nights</p>
+                </div>
+                <p class="mtkenya-includes-title">What's Included:</p>
+                <ul class="mtkenya-includes">
+                  <li>Private round-trip 4x4 transport from Nairobi.</li>
+                  <li>Professional mountain guide for safe route navigation.</li>
+                  <li>Full-board accommodation at a mountain lodge or base camp.</li>
+                  <li>Park entry fees and conservation levies.</li>
+                  <li>Scenic hikes and mountaineering opportunities on select routes.</li>
+                  <li>Breathtaking high-altitude scenery and unique alpine flora.</li>
+                  <li>Bottled drinking water provided for hydration needs.</li>
+                </ul>
+              </article>
+            </details>
+            <details class="card package-folder">
+              <summary>Travel Beyond the Sea</summary>
+              <h4 class="package-subtitle">
+                Destination: UK, Canada, Australia
+              </h4>
+              <img
+                class="package-image"
+                src="./images/four.jpeg"
+                alt="Travel beyond the sea destination"
+              />
+              <p>Duration: Custom based on program</p>
+              <p>
+                Includes visa guidance, flight booking, hotel setup, and
+                pre-departure support.
+              </p>
+            </details>
+            <details class="card package-folder">
+              <summary>Beach Tourism Deal</summary>
+              <h4 class="package-subtitle">Destination: Diani & Watamu</h4>
+              <img
+                class="package-image"
+                src="./images/two.jpeg"
+                alt="Beach tourism destination"
+              />
+              <p>Duration: 4 days / 3 nights</p>
+              <p>
+                Includes beach resort stay, transport, marine activities, and
+                guided coastal excursions.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about">
+          <h2>About HK Adventure</h2>
+          <p>
+            Welcome to HK Adventure, your gateway to unforgettable travel
+            experiences. We are a premier travel management company dedicated to
+            turning your dream vacations into reality.
+          </p>
+          <p>
+            At HK Adventure, we don’t just book trips; we craft personalized
+            journeys that inspire and delight. Whether you are looking for the
+            absolute best in adventure tourism, such as hiking the legendary
+            peaks of Mt Kenya, a tranquil escape to serene beaches, an
+            exhilarating safari through the African wild, or an immersive
+            journey into rich cultural tourism, we have the expertise to make
+            it happen.
+          </p>
+          <p>
+            We simplify the entire travel process by providing a comprehensive
+            suite of services under one roof. Our offerings include complete
+            travel arrangements, seamless flight and hotel bookings, and
+            professional visa assistance.
+          </p>
+          <p>
+            When you choose HK Adventure, you are choosing a team that is
+            passionate, experienced, and committed to your satisfaction. Our
+            attention to detail ensures that your only job is to pack your bags
+            and get ready for the adventure of a lifetime.
+          </p>
+        </div>
+      </section>
+
+      <section id="mission" class="section alt">
+        <div class="container about">
+          <h2>Our Mission</h2>
+          <p>
+            To provide world-class, seamless, and personalized travel
+            management services. We strive to offer our clients diverse and
+            enriching travel options, from adrenaline-pumping adventures and
+            wild safaris to cultural explorations and relaxing beach getaways.
+            We are dedicated to ensuring that every client’s journey is safe,
+            enjoyable, memorable, and expertly coordinated
+          </p>
+        </div>
+      </section>
+
+      <section id="vision" class="section">
+        <div class="container about">
+          <h2>Our Vision</h2>
+          <p>
+            Our vision is to become the leading and most trusted travel and
+            adventure company in the region, recognized for our commitment to
+            quality, innovative travel solutions, and exceptional customer
+            service. We aim to inspire a love for travel and adventure in every
+            client we serve, creating lasting memories and opening the world to
+            a new generation of explorers.
+          </p>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container">
+          <h2>Contact Us</h2>
+          <p>
+            Email:
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=hkadventure.hr@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              >hkadventure.hr@gmail.com</a
+            >
+          </p>
+          <p>Manager: <a href="tel:+254727621088">0727621088</a></p>
+          <p>Office Hours: Monday - Saturday, 8:00 AM - 6:00 PM</p>
+        </div>
+      </section>
+
+      <section id="follow-us" class="section">
+        <div class="container">
+          <h2>Follow Us</h2>
+          <div class="social-links">
+            <a
+              class="social-link"
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow us on LinkedIn"
+              title="LinkedIn"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/linkedin.svg"
+                alt=""
+              />
+            </a>
+            <a
+              class="social-link"
+              href="https://www.facebook.com/profile.php?id=61552404251639"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow us on Facebook"
+              title="Facebook"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/facebook.svg"
+                alt=""
+              />
+            </a>
+            <a
+              class="social-link"
+              href="https://vm.tiktok.com/ZS9RudmnupLun-YxG8w/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow us on TikTok"
+              title="TikTok"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/tiktok.svg"
+                alt=""
+              />
+            </a>
+            <a
+              class="social-link"
+              href="https://www.instagram.com/adventure4593?igsh=Y2c2dHI1anhtZWow"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow us on Instagram"
+              title="Instagram"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/instagram.svg"
+                alt=""
+              />
+            </a>
+            <a
+              class="social-link"
+              href="https://x.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow us on X"
+              title="X"
+            >
+              <img
+                src="https://cdn.jsdelivr.net/npm/simple-icons@v11/icons/x.svg"
+                alt=""
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> HK Adventure. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <a
+      class="btn whatsapp-btn whatsapp-float"
+      href="https://wa.me/254741546213"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat on WhatsApp"
+      title="Chat on WhatsApp"
+    >
+      <svg
+        class="whatsapp-icon"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+      >
+        <path
+          fill="currentColor"
+          d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.2c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.7.9-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.3 7.3 0 0 1-1.4-1.8c-.1-.2 0-.3.1-.4l.4-.4.2-.3.1-.3c0-.1 0-.3-.1-.4s-.5-1.3-.7-1.8c-.2-.4-.4-.4-.5-.4h-.4c-.1 0-.4.1-.6.3s-.8.8-.8 1.9.8 2.2.9 2.3 1.5 2.4 3.6 3.4a12 12 0 0 0 1.2.4 2.9 2.9 0 0 0 1.4.1c.4-.1 1.4-.6 1.5-1.2s.1-1 .1-1.1-.2-.2-.4-.3Z"
+        />
+      </svg>
+      <span class="whatsapp-label">Contact Us</span>
+    </a>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
